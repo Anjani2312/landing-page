@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant landing page</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <nav class="navbar">
+            <a href="#home" style="--i:1" class="active">Home</a> 
+            <a href="#about" style="--i:2">About</a>
+            <a href="#booking" style="--i:2">Booking</a>
+            <a href="#contact" style="--i:2">Contact</a>
+        </nav>
+    </header>
+        
+<section class="home" id="home">
+        
+<div class="container">
+    <div class="left">
+        <h1>
+            Try our <span id="del">Delicious</span> Meal
+        </h1>
+        <p>
+            Experience the best flavors in town at Restro!
+            Enjoy delicious food, a comfortable atmosphere,
+            and excellent service.
+        </p>
+        <br>
+        <a href="#" class="btn">Reserve a Table</a>
+    </div>
+    <div class="right">
+        <img src="images/food image.jpg" alt="Restaurant Food">
+    </div>
+</div>
+
+    
+</section>
+
+<!-- About -->
+<section class="about" id="about">
+        <div class="about-text">
+            <h2>About <span>Us</span></h2>
+
+        <p>
+            Welcome to Restro, where every dish is prepared with fresh ingredients
+            and authentic flavors. Our experienced chefs are passionate about creating
+            delicious meals in a warm and friendly atmosphere. Whether you're here for
+            lunch, dinner, or a family celebration, we are committed to providing
+            excellent food and outstanding service.
+            </p>
+            
+                </div>
+</section>
+
+<!-- Booking -->
+
+<section id="booking" class="booking">
+
+    <div class="booking-container">
+
+        <!-- Left Side -->
+        <div class="booking-content">
+            <h2>Book <span>Your Table</span></h2>
+
+            <p>
+                Reserve your table in advance and enjoy a memorable dining
+                experience with your family and friends.
+            </p>
+        </div>
+
+        <!-- Right Side -->
+        <div class="booking-form">
+
+            <form action="https://formspree.io/f/mqerwawg" method="POST">
+
+                <input type="text" name="text" placeholder="Your Name" required>
+
+                <input type="email" name="email" placeholder="Email Address" required>
+
+                <input type="tel" name="telephone" placeholder="Phone Number" required>
+
+                <input type="date" name="date" placeholder="Date" required>
+
+                <input type="time" name="time" placeholder="Time" required>
+
+                <input type="number" name="number" placeholder="Guests" required>
+
+                <textarea name="request" placeholder="Any Request (Optional)"></textarea>
+
+                <button type="submit">Reserve Now</button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Contact -->
+<section id="contact" class="contact">
+
+    <div class="contact-container">
+
+        <div class="contact-info">
+
+            <h2>Contact <span>Us</span></h2>
+
+            <p>
+                We'd love to hear from you! Whether you have a question,
+                want to reserve a table, or need assistance,
+                feel free to contact us.
+            </p>
+
+            <div class="info-box">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>123 Food Street, Pune, Maharashtra</span>
+            </div>
+
+            <div class="info-box">
+                <i class="fa-solid fa-phone"></i>
+                <span>+91 98765 43210</span>
+            </div>
+
+            <div class="info-box">
+                <i class="fa-solid fa-envelope"></i>
+                <span>itsanju2305@gmail.com</span>
+            </div>
+
+            <div class="info-box">
+                <i class="fa-solid fa-clock"></i>
+                <span>Open Daily : 10:00 AM - 11:00 PM</span>
+            </div>
+
+        </div>
+
+        <div class="contact-form">
+
+            <form action="https://formspree.io/f/xrenrbrp" method="POST">
+
+
+                <input type="text" name="text" placeholder="Your Name" required>
+
+                <input type="email" name="email" placeholder="Your Email" required>
+
+                <input type="tel" name="telephone" placeholder="Phone Number" required>
+
+                <textarea rows="6"  placeholder="Your Message"></textarea>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
